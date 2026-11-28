@@ -4,8 +4,8 @@
   "description": "��#\u0000 \u0000t\u0000a\u0000l\u0000l\u0000e\u0000r\u0000-\u0000c\u0000a\u0000l\u0000i\u0000d\u0000a\u0000d\u0000\r\u0000 \u0000",
   "main": "index.js",
   "scripts": {
-    "test": "jest --coverage",
-    "lint": "eslint src"    
+    "test": "node ./node_modules/jest/bin/jest.js --coverage --runInBand",
+    "lint": "node ./node_modules/eslint/bin/eslint.js src"
   },
   "repository": {
     "type": "git",
