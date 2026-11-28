@@ -7,3 +7,11 @@ test('promedio de 3 notas', () => {
 test('estado aprobado', () => {
   expect(estado(4)).toBe('Aprobado');
 });
+
+test('estado recupera', () => {
+  expect(estado(2)).toBe('Recupera');
+});
+
+test('estado reprobado', () => {
+  expect(estado(1)).toBe('Reprobado');
+});
