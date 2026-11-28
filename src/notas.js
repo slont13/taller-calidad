@@ -1,6 +1,6 @@
 function calcularPromedio(notas) {
-  var suma = 0;
-  for (var i = 0; i < notas.length; i++) {
+  let suma = 0;
+  for (let i = 0; i < notas.length; i++) {
     suma = suma + notas[i];
   }
   return suma / notas.length;
